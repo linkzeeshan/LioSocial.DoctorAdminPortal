@@ -1,0 +1,3 @@
+@model IReadOnlyList<ManagedDoctorVm>
+@{ViewData["Title"]="Doctor Management";}
+<section class="panel-card"><div class="panel-header"><h2>Doctors</h2><button class="btn btn-primary btn-sm">Invite Doctor</button></div><table class="table portal-table"><thead><tr><th>Name</th><th>Specialty</th><th>Status</th><th>Verification</th><th>Rating</th><th>Appointments</th><th>Revenue</th><th></th></tr></thead><tbody>@foreach(var d in Model){<tr><td>@d.Name</td><td>@d.Specialty</td><td><span class="status-pill">@d.Status</span></td><td>@d.Verification</td><td>@d.Rating</td><td>@d.Appointments</td><td>$@d.Revenue</td><td><button class="btn btn-sm btn-outline-light">Review</button></td></tr>}</tbody></table></section>

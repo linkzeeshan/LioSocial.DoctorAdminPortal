@@ -1,0 +1,3 @@
+@model IReadOnlyList<ModerationVm>
+@{ViewData["Title"]="Moderation Queue";}
+<section class="panel-card"><div class="panel-header"><h2>Reports</h2><button class="btn btn-danger-soft btn-sm">Bulk Action</button></div><div class="moderation-list">@foreach(var m in Model){<div class="moderation-card"><div><strong>@m.Type</strong><small>@m.Reason</small></div><span>@m.Reporter</span><span>@m.Priority</span><span class="status-pill">@m.Status</span><button class="btn btn-sm btn-primary">Resolve</button></div>}</div></section>

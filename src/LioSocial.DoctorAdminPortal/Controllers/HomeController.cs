@@ -1,0 +1,1 @@
+using Microsoft.AspNetCore.Mvc;namespace LioSocial.DoctorAdminPortal.Controllers;public sealed class HomeController:Controller{public IActionResult Index()=>RedirectToAction("Login","Auth");public IActionResult Error()=>View();}

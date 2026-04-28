@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{const c=location.pathname.toLowerCase();document.querySelectorAll('.portal-nav a').forEach(a=>{if(c.startsWith((a.getAttribute('href')||'#').toLowerCase()))a.classList.add('active')})});

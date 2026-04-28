@@ -1,0 +1,3 @@
+@model IReadOnlyList<AuditLogVm>
+@{ViewData["Title"]="Audit Logs";}
+<section class="panel-card"><div class="panel-header"><h2>Audit Trail</h2><button class="btn btn-outline-light btn-sm">Export</button></div><table class="table portal-table"><thead><tr><th>Time</th><th>Actor</th><th>Action</th><th>Entity</th><th>Severity</th><th>IP</th></tr></thead><tbody>@foreach(var l in Model){<tr><td>@l.Time.ToString("MMM dd, HH:mm")</td><td>@l.Actor</td><td>@l.Action</td><td>@l.Entity</td><td><span class="status-pill">@l.Severity</span></td><td>@l.IpAddress</td></tr>}</tbody></table></section>

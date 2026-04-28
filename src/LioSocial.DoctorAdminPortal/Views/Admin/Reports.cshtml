@@ -1,0 +1,4 @@
+@model IReadOnlyList<AdminReportVm>
+@{ViewData["Title"]="Reports";}
+<div class="report-grid">
+    @foreach(var r in Model){<article class="report-card"><div class="d-flex justify-content-between"><strong>@r.Title</strong><span>@r.Status</span></div><div class="mood">@r.Value</div><p>@r.Description</p></article>}</div>

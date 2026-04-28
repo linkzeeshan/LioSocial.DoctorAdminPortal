@@ -1,0 +1,2 @@
+@model IReadOnlyList<MetricCard>
+<div class="metric-grid">@foreach(var item in Model){<div class="metric-card tone-@item.Tone"><div class="metric-icon"><i class="bi @item.Icon"></i></div><div><div class="metric-title">@item.Title</div><div class="metric-value">@item.Value</div><div class="metric-trend">@item.Delta</div></div></div>}</div>
